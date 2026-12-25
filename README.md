@@ -31,6 +31,19 @@ I am a **Healthcare Data Specialist**, with a strong academic foundation in **Bi
 
 ---
 
+### 🧠 M.Sc. Thesis Project
+
+**Multi-Stream Neural Network for Neonatal Cry Classification**  
+*University of Bologna — Biomedical Engineering (Neuroscience)* | `2024`
+
+Designed and implemented a **multi-stream deep learning architecture** to classify neonatal cries, combining heterogeneous feature representations extracted from audio signals.
+
+- **Problem:** Automated classification of infant cries to support non-invasive biomedical analysis.
+- **Approach:** Built a multi-stream neural network in **Python** to jointly process multiple input streams and improve classification robustness.
+- **Stack:** `Python`, `Deep Learning`, `Neural Network`, `Audio Signal Processing`
+
+---
+
 ### 🛠️ Tech Stack
 
 **Languages & Scientific Computing**  
@@ -39,14 +52,11 @@ I am a **Healthcare Data Specialist**, with a strong academic foundation in **Bi
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
-**Data Science & ML**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-**Databases & Tools**  
+**Databases**  
 ![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle_(Basic)-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+**Tools & Environment**  
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -61,15 +71,6 @@ I am a **Healthcare Data Specialist**, with a strong academic foundation in **Bi
 | :--- | :--- | :--- |
 | **[Project Name](https://github.com/TUO_USERNAME/repo-1)** | Dashboard interattiva per analisi dati e monitoraggio KPI. | `Python`, `Data Analysis`, `Web App` |
 | **[Project Name](https://github.com/TUO_USERNAME/repo-2)** | Applicazione web ad uso personale per organizzazione e visualizzazione dati. | `Python`, `SQL`, `Web App` |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pietro22297&show_icons=true&theme=github_dark&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pietro22297&layout=compact&theme=github_dark&hide_border=true" height="150" alt="Top Languages" />
-</div>
 
 ---
 
