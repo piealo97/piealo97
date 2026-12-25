@@ -5,7 +5,6 @@
 Currently based in Modena, Italy 📍
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pietroaloi1997)
-[![University](https://img.shields.io/badge/Alma_Mater_Studiorum-University_of_Bologna-B42828?style=for-the-badge)](https://www.unibo.it/)
 
 </div>
 
